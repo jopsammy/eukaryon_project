@@ -1,5 +1,5 @@
 {
-  "data_as_of": "2026-11-16",
+  "data_as_of": "2026-11-26",
   "steles": ["S0", "S1", "S2", "S2-b", "S3a", "S3b", "S4.5", "S5"],
   "confluence": [
     {
@@ -432,7 +432,7 @@
       "u0": 72,
       "front": 0,
       "fixedPsi": 330,
-      "nodes": ["F24", "F24-B0", "F24-B1", "F24-B3"]
+      "nodes": ["F24", "F24-B0", "F24-B1", "F24-B3", "F24-GB"]
     },
     {
       "key": "f27",
@@ -579,7 +579,7 @@
       "u0": 490,
       "front": 0,
       "fixedPsi": 310,
-      "nodes": ["F37", "F37-W15", "F37-UI", "F37-H14", "F37-SYS"]
+      "nodes": ["F37", "F37-W15", "F37-UI", "F37-H14", "F37-SYS", "F37-AD"]
     },
     {
       "key": "f701",
@@ -611,7 +611,7 @@
       "u0": 900,
       "front": 0,
       "fixedPsi": 30,
-      "nodes": ["F38", "F38-T1", "F38-U", "F38-R2"]
+      "nodes": ["F38", "F38-T1", "F38-U", "F38-R2", "F38-UNDO", "F38-RC", "F38-B"]
     },
     {
       "key": "f39",
@@ -634,6 +634,71 @@
       "front": 0,
       "fixedPsi": 90,
       "nodes": ["F40", "F40-ADP", "F40-R2", "F40-CL"]
+    },
+    {
+      "key": "r15",
+      "anchor": "F701A-CL",
+      "name": "追加 · R15 停止作用域统一",
+      "climb": 14,
+      "step": 44,
+      "u0": 80,
+      "front": 0,
+      "nodes": ["R15-0", "R15-CL"],
+      "fixedPsi": 268
+    },
+    {
+      "key": "r16",
+      "anchor": "F701A-CL",
+      "name": "追加 · R16 终止因果门",
+      "climb": 14,
+      "step": 44,
+      "u0": 260,
+      "front": 0,
+      "nodes": ["R16-5", "R16-6"],
+      "fixedPsi": 292
+    },
+    {
+      "key": "r17",
+      "anchor": "F701A-CL",
+      "name": "追加 · R17 D_total 性能线",
+      "climb": 14,
+      "step": 44,
+      "u0": 440,
+      "front": 0,
+      "nodes": ["R17", "R17P", "R18"],
+      "fixedPsi": 276
+    },
+    {
+      "key": "f702",
+      "anchor": "F701A-CL",
+      "name": "追加 · F702 核潜能释放",
+      "climb": 20,
+      "step": 44,
+      "u0": 200,
+      "front": 0,
+      "nodes": ["F702-0", "F702-A", "F702-B", "F702-C", "F702-D", "F702-E"],
+      "fixedPsi": 220
+    },
+    {
+      "key": "f41",
+      "anchor": "F40-CL",
+      "name": "追加 · f41 MDLT 加速套件",
+      "climb": 14,
+      "step": 44,
+      "u0": 64,
+      "front": 0,
+      "nodes": ["F41-0", "F41-CL"]
+    },
+    {
+      "key": "f42",
+      "anchor": "S5-E",
+      "name": "追加 · f42 TUI 终端表面",
+      "climb": 14,
+      "step": 36,
+      "u0": 900,
+      "front": 0,
+      "fixedPsi": 240,
+      "nodes": ["F42-P1", "F42-P2"]
     }
   ],
   "nodes": [
@@ -1422,14 +1487,14 @@
       "id": "S5-E",
       "parent": "S5-RA",
       "lane": "主干",
-      "date": "2026-11-16",
+      "date": "2026-11-26",
       "status": "进行中",
       "label": "S5 执行 · W1 续推（新核 + 治理支线）",
-      "gist": "11 月主线 = 新核与收尾程序；治理三支线并行。",
+      "gist": "11 月末 = 三线闭合 + 核潜能释放开工 + 终端表面收束。",
       "story": {
         "why": "蓝图既定，剩下的就是按波次把牌打完——但执行中暴露原波次假设失效（f27 移出 W1、追加支线超出 C1、f26 扩为三档、共享面失真），必须先重排再开工。",
         "what": "2026-11-01 v9 拓扑调优（D1~D6=A）：W0 解门（V3+V4+V2 批量 + 只读/离线准备）→ W1 双车道（M：f26→f28；P：f25→f29；收尾：f27/f34/f36/f37）→ W2 收口坐签 → W3 总门（F37-SYS 软门 → f24-β → S5 GN-004 T3 → V6）。",
-        "result": "2026-11-01 批#2 落地：V3 直接授权并写入 public 1.1.0；W1 双车道开跑——P 车道 f25/f29 执行中（变更档 status=修复中），M 车道 f26 WP1/WP2/WP4 实装进行中、f28 设计基线与补丁草案已产；收尾车道 f27 CP-V 已拆 Design/Value、f34 root-auto 登记当前不可判定、f36 T3 P0-2 追认 + W6 窗口方案成文；F37 H-14b 已交付、H-14c~e 未启动。 2026-11-16：f701 新核 V6 有条件批准未清；f701-a 已立项并推进（V2 契约落 public、N 闭合、E4b live 冻结）；f38/f39/f40 三面治理支线并行；f34 冻结待 R14。"
+        "result": "2026-11-01 批#2 落地：V3 直接授权并写入 public 1.1.0；W1 双车道开跑——P 车道 f25/f29 执行中（变更档 status=修复中），M 车道 f26 WP1/WP2/WP4 实装进行中、f28 设计基线与补丁草案已产；收尾车道 f27 CP-V 已拆 Design/Value、f34 root-auto 登记当前不可判定、f36 T3 P0-2 追认 + W6 窗口方案成文；F37 H-14b 已交付、H-14c~e 未启动。 2026-11-16：f701 新核 V6 有条件批准未清；f701-a 已立项并推进（V2 契约落 public、N 闭合、E4b live 冻结）；f38/f39/f40 三面治理支线并行；f34 冻结待 R14。 2026-11-24：F34/F701/F701-a 按 program-level 闭合（接受残余）；F41 MDLT 12/12 人类签收；磁盘止血 ≈139GB→≈70.0GB；锚点净化三波闭合。2026-11-25：F702 执行门 OPEN。2026-11-26：F702 面-A/面-C 收口、面-B 待签收、面-D 待终裁、面-E BLOCKED；f42 终端表面 Phase 1 收束（6/10 点闭合，单元未闭合，Phase 2 门 BLOCKED）；R15/R16/R17/R18 与 f38 族持续推进。S5 阶段 E·W1 仍全局未闭合。"
       },
       "tasks": [
         ["W0 f23 AC 范式全谱融汇迁移", "已闭合"],
@@ -1439,13 +1504,21 @@
         ["W1 f31 架构审计（审计闭合）", "进行中"],
         ["横向 f32 规则整改（已闭合）", "已闭合"],
         ["追加 f33 上游技能清收（已闭合）", "已闭合"],
-        ["追加 f34 卡死守卫（P1/P2 + F34-D 已交付）", "进行中"],
+        ["追加 f34 卡死守卫（P1/P2 + F34-D 已交付）", "已闭合"],
         ["预留 f35 行为音效（B0 设计闭）", "进行中"],
         ["追加 f36 核独立看护（B2 + W5 部分）", "进行中"],
         ["收尾 f37 锚点记账（W1~W5 过审、UI 冻结；H-14b 已交付）", "进行中"],
         ["v9 W1 双车道（f26/f28 · f25/f29）", "进行中"],
         ["追加 f38/f39/f40（治理支线）", "进行中"],
-        ["追加 f701 新核 / f701-a 收尾程序", "进行中"]
+        ["追加 f701 新核 / f701-a 收尾程序", "已闭合"],
+        ["追加 f41 MDLT 加速套件（12/12 人类签收）", "已闭合"],
+        ["磁盘止血与写面治理（程序级）", "已闭合"],
+        ["追加 F702 核潜能释放（面-A/C 收口）", "进行中"],
+        ["追加 f42 TUI 终端表面（Phase 1 收束）", "进行中"],
+        ["R15/R16/R17/R18 终止与性能线", "进行中"],
+        ["追加 f38 族（撤销投影 / 回合轴 / 稀疏策略）", "进行中"],
+        ["f24 黄金基线（GB1 静态全绿）", "进行中"],
+        ["f37 锚点发现落地包（带残差接受）", "进行中"]
       ],
       "detail": "执行模型 = 人类指挥单一主线委派（裁决㉓）。追加支线 = f33~f37（f35 不进入 C1–C12，维持 B0 预留）；共享面令牌见 v9 §15.3（核/U0/madoka/.eureka/cherry+构建 alias/public）。",
       "links": [".trae/specs/s5-finalization/topology.md", ".trae/documents/20261101_模块0_S5全局拓扑调优提案.md"],
@@ -2588,14 +2661,14 @@
       "id": "F34",
       "parent": "S5-E",
       "lane": "f34 子代理卡死守卫",
-      "date": "2026-11-14",
-      "status": "进行中",
+      "date": "2026-11-24",
+      "status": "已闭合",
       "label": "f34 子代理卡死守卫（无活动仲裁）",
-      "gist": "实现与真机链路已绿，复验收口未过。",
+      "gist": "program-level 已闭合；技术残余挂账。",
       "story": {
         "why": "2026-10-19 实测：子任务已完成、父会话却再无新 part（父静止 8 小时）——且卡死会逐层向上传导，直至整棵集群冻结。判据必须是「会话 last-activity」而非总时长。",
         "what": "无活动仲裁机制：检测器（独立于被监控对象）+ 终止动作 + 上级「疑似卡死」上报 + 参数化；H2=E 原子终止帧（TerminalRecord）与父会话零 user message。",
-        "result": "2026-10-20 人类批准 C-f34-1；10-22 P1/P2 实现完成、F34-D 外部看护 + 34P 落地、真机 T1/T8/C-2-B 与 B-09 有实体证据。仍缺：双通道复验（含多级嵌套）、root-auto 真实路径、f27 BV 消费；B3/B4 未闭合。 2026-11-10 R10 后随 F701 立项冻结；11-12 R11 复跑、R12/R13 小规模与 N++；11-13 R13.5 完成接线与因果账本；11-14 R13.5c 三轮归因收口（152ms 主因 = 新核配套）。R14 renderer / 指标口径优化未启动；F34 仍冻结，未闭合。"
+        "result": "2026-10-20 人类批准 C-f34-1；10-22 P1/P2 实现完成、F34-D 外部看护 + 34P 落地、真机 T1/T8/C-2-B 与 B-09 有实体证据。仍缺：双通道复验（含多级嵌套）、root-auto 真实路径、f27 BV 消费；B3/B4 未闭合。 2026-11-10 R10 后随 F701 立项冻结；11-12 R11 复跑、R12/R13 小规模与 N++；11-13 R13.5 完成接线与因果账本；11-14 R13.5c 三轮归因收口（152ms 主因 = 新核配套）。R14 renderer / 指标口径优化未启动；F34 仍冻结，未闭合。 2026-11-24 人类指令「F34 闭合」：按 program-level 闭合、接受残余（O2/O3 阶段日志缺失 / G5 桥端点零观测 / G8 synth replay FAIL / D_DOM UNDECIDABLE / commit→paint 308.5ms 等），不宣称技术全绿；B3/B4 复验与收口转 accepted residual。"
       },
       "tasks": [
         ["B0 设计 + 十三轮 GN-004", "已闭合"],
@@ -2606,7 +2679,7 @@
       ],
       "detail": "检测器落点 = E 混合 / D 独立进程+守护；信号源 = 核 SSE 主（桥备 / DB 兜底）；特批参数 per-task（动核 K-11）+ 审计留痕。",
       "links": [".trae/specs/f34-subagent-hang-guard/spec.md", ".trae/specs/f34-subagent-hang-guard/note.md"],
-      "marks": []
+      "marks": ["V"]
     },
     {
       "id": "F34-B2",
@@ -4056,14 +4129,14 @@
       "id": "F701",
       "parent": "S5-E",
       "lane": "f701 新核 prokaryon",
-      "date": "2026-11-10",
-      "status": "进行中",
+      "date": "2026-11-24",
+      "status": "已闭合",
       "label": "f701 新核 eureka prokaryon（另起一核）",
-      "gist": "新核立项并跑通基准；收尾程序另立。",
+      "gist": "program-level 已闭合；R18 性能尾巴挂账。",
       "story": {
         "why": "旧核（opencode 基线）的性能与语义天花板已经摸到——终止、真相面、读模型各自为政，继续在旧核上打补丁只会把复杂度堆到不可控。",
         "what": "以 opencode 为蓝本与兼容接口，clean-room 构筑双原核四平面新核（执行面 AEP / 真相热面 / 真相冷面 / 读模型），用 A0→E0→F0 迭代环逐轮做 A/B 与语义对齐，再 FULL 全量构筑与接线。",
-        "result": "2026-11-10 立项；E0/E0c 首轮 met（real 吞吐 0.5→22.4 cps = 44.8×；M1 409→31.5ms 为 fake / A1 同口径代理）、E2/E2b 产出架构性能证据包；11-11 V5 批准并冻结受试体，FULL 构筑 + Cherry 设置页接线完成；V6 = 有条件批准（公共契约落盘 / 完整类型检查 / 真实客户端验证未清），F701 未闭合。"
+        "result": "2026-11-10 立项；E0/E0c 首轮 met（real 吞吐 0.5→22.4 cps = 44.8×；M1 409→31.5ms 为 fake / A1 同口径代理）、E2/E2b 产出架构性能证据包；11-11 V5 批准并冻结受试体，FULL 构筑 + Cherry 设置页接线完成；V6 = 有条件批准（公共契约落盘 / 完整类型检查 / 真实客户端验证未清），F701 未闭合。 2026-11-24 人类指令「F701/F701-a 闭合」：program-level 闭合，技术残余 R1–R8 转 accepted residual；同日 R18 性能报告完成（root n=21 p50/p95 811.4/976.0 优于旧核 993.5/1144.8，child p95 2049.1 仍 FAIL）。"
       },
       "tasks": [
         ["C0 四锚与预注册冻结", "已闭合"],
@@ -4122,13 +4195,13 @@
       "id": "F701-V6",
       "parent": "F701",
       "lane": "f701 新核 prokaryon",
-      "date": "2026-11-11",
-      "status": "进行中",
-      "label": "V6 有条件批准（未闭幕）",
-      "gist": "条件未清：契约落盘 / 类型检查 / 真机验证。",
+      "date": "2026-11-24",
+      "status": "已闭合",
+      "label": "V6 批准与程序级闭幕",
+      "gist": "program-level 闭幕；残余转挂账。",
       "story": null,
       "tasks": null,
-      "detail": "人类 V6 = 有条件批准：① V2 五件 public 落盘；② 完整 renderer typecheck；③ 真实 Electron/Cherry 运行期验证。F701 未闭合；F34 R14 作为二次验收尾巴移交 F701-a。",
+      "detail": "人类 V6 = 有条件批准：① V2 五件 public 落盘；② 完整 renderer typecheck；③ 真实 Electron/Cherry 运行期验证。F701 未闭合；F34 R14 作为二次验收尾巴移交 F701-a。 2026-11-24 随 F701/F701-a program-level 闭合闭幕；技术残余转 accepted residual。",
       "links": [".eureka/specs/F701_eureka-prokaryon/note.md"],
       "marks": ["[V]"]
     },
@@ -4423,6 +4496,459 @@
       "detail": "主线程 AGENTS 强化已落；剩余 = 人类签收、现有脚本迁移、CI 拦截、非 Windows 移植。",
       "links": [".trae/specs/f40-test-entry-adapter/tasks.md"],
       "marks": []
+    },
+    {
+      "id": "R15-0",
+      "parent": "F701A-CL",
+      "lane": "R15 停止作用域统一",
+      "date": "2026-11-18",
+      "status": "已闭合",
+      "label": "R15 立项与四锚",
+      "gist": "停止作用域统一立项冻结。",
+      "story": {
+        "why": "R14 之后停止语义仍按作用域分裂：同一 child 在不同路径被重复记账，R14 增量化无法判定。",
+        "what": "立项 R15：统一停止作用域、一 child 一节点、R14 增量化可判、证据可复核四目标，四锚冻结。",
+        "result": "2026-11-18 立项并冻结四锚；进入取证与收口。"
+      },
+      "tasks": null,
+      "detail": "写面 = 停止链与证据面；不改产品语义结论。",
+      "links": [".trae/specs/r15-stop-scope-identity/spec.md", ".trae/specs/r15-stop-scope-identity/note.md"],
+      "marks": []
+    },
+    {
+      "id": "R15-CL",
+      "parent": "R15-0",
+      "lane": "R15 停止作用域统一",
+      "date": "2026-11-25",
+      "status": "已闭合",
+      "label": "program-level 收口",
+      "gist": "人类签收；残差 R-1..R-5。",
+      "story": {
+        "why": "收口判据需实测证据而非口头结论。",
+        "what": "三项实测：送达 24/24、fresh-confirm 24/24、strict6 p95 57.35ms；R16 结构面 24 例双臂达。",
+        "result": "2026-11-25 人类按 program-level 签收；残差 R-1 run 级 live 复用 UNDECIDABLE、R-2 MDLT 非正式凭据、R-3 seq 全 null、R-4 userData 共享、R-5 窄口径。"
+      },
+      "tasks": null,
+      "detail": "闭合只落 CLOSURE_RECORD 与 note；R15 四锚头部仍滞后，不回溯改写。",
+      "links": ["test_reports/f702/r15/CLOSURE_RECORD.md", ".trae/specs/r15-stop-scope-identity/note.md"],
+      "marks": ["V"]
+    },
+    {
+      "id": "R16-5",
+      "parent": "F701A-CL",
+      "lane": "R16 终止因果门",
+      "date": "2026-11-19",
+      "status": "当前不可判定",
+      "label": "R16.5 终止因果门",
+      "gist": "Q1 基线 PASS；因果门 UNDECIDABLE。",
+      "story": {
+        "why": "R15 收口后需重建 post-R15 基线并做三臂因果门，决定 R17 是否 go。",
+        "what": "四锚/N1–N5 闭合；clean n=21 基线 D_total 481.8ms；Q2 归因与 Q3 门判定。",
+        "result": "Q1 PASS；Q2 归因 UNDECIDABLE、Q3 gate UNDECIDABLE ⇒ 因果门未闭合，R17 未获 go。"
+      },
+      "tasks": null,
+      "detail": "证据 = checklist §Q1–Q3；负结论如实保留。",
+      "links": [".trae/specs/r16_5-termination-causal-gate/note.md", ".trae/specs/r16_5-termination-causal-gate/checklist.md"],
+      "marks": []
+    },
+    {
+      "id": "R16-6",
+      "parent": "R15-CL",
+      "lane": "R16 终止因果门",
+      "date": "2026-11-19",
+      "status": "当前不可判定",
+      "label": "R16.6 D_total 与 D_DOM",
+      "gist": "测量链 0 valid；R17 NO_GO。",
+      "story": {
+        "why": "D_DOM 两处断链使 D_total 不可归因，需代表树与 observer 分层。",
+        "what": "代表树门（12/6）与最小臂建设，D_total 校准。",
+        "result": "代表树门 PASS 但测量链 0 valid ⇒ GATE UNDECIDABLE、R17 NO_GO；未闭合。"
+      },
+      "tasks": null,
+      "detail": "产品终点 KPI 于 2026-11-19 改为 D_total（人类裁决）。",
+      "links": [".trae/specs/r16_6-dtotal-ddom-causal/note.md", ".trae/specs/r16_6-dtotal-ddom-causal/tasks.md"],
+      "marks": []
+    },
+    {
+      "id": "R17",
+      "parent": "F701A-CL",
+      "lane": "R17 D_total 性能线",
+      "date": "2026-11-19",
+      "status": "进行中",
+      "label": "R17 D_total < 300 攻坚",
+      "gist": "C2 已接线；root 未达 300ms。",
+      "story": {
+        "why": "产品终点 KPI 改为 D_total；旧核/新核都未稳定进入 300ms。",
+        "what": "C2 产品默认 ON、真实代表树、D_total<300 目标；child-stop P5 与 root V16 双口径 n=21 复跑。",
+        "result": "C2 接线与 11/3 代表树已闭；child-stop P5 207.3/258.6 PASS、root V16 PASS（11-23）；但 root D_total 未达 300、W8 BLOCKED(gate_hit_rate)；R17 四锚未闭合。"
+      },
+      "tasks": [
+        ["C2 产品接线", "已闭合"],
+        ["child-stop P5 n=21", "已闭合"],
+        ["root D_total < 300", "进行中"],
+        ["W8 门（gate_hit_rate）", "进行中"]
+      ],
+      "detail": "引用时必须注明 root 与 child 两口径，不得混用。",
+      "links": [".trae/specs/r17-dtotal-under-300/note.md", ".trae/specs/r17-dtotal-under-300/tasks.md"],
+      "marks": []
+    },
+    {
+      "id": "R17P",
+      "parent": "R17",
+      "lane": "R17 D_total 性能线",
+      "date": "2026-11-23",
+      "status": "进行中",
+      "label": "R17+ 旧核差距拆解",
+      "gist": "差距定位桥段 +328.8ms。",
+      "story": {
+        "why": "旧核 993.5/1144.8 vs 新核 1179.6/1357.7，需拆解差距来源。",
+        "what": "同 V16 谓词 / 10 节点 / n=21 重跑旧核，分段归因。",
+        "result": "差距 B_bridge +328.8ms 主导；报告完成但非闭合声明；R18 据此把 join 移出关键路径。"
+      },
+      "tasks": null,
+      "detail": "O-R-13n-808.2 判无效对照；报告仅作现状对齐。",
+      "links": [".trae/documents/20261123_模块0_R17plus实施记录.md"],
+      "marks": []
+    },
+    {
+      "id": "R18",
+      "parent": "R17",
+      "lane": "R17 D_total 性能线",
+      "date": "2026-11-24",
+      "status": "进行中",
+      "label": "R18 停止时延 join 异步化",
+      "gist": "root 976ms 改善；child p95 仍 FAIL。",
+      "story": {
+        "why": "interrupt() 在返回 202 前同步 join worker（上限 500ms），把 B_bridge 拖长。",
+        "what": "把 worker 回收移出 202 关键路径（后台 join，保留同步回退开关）；n=21 双口径复跑。",
+        "result": "root p50/p95 811.4/976.0 显著优于旧核 993.5/1144.8；child p50 209.8 / p95 2049.1 = FAIL（尾样本 392.3/2049.1/2814.1）；最终报告完成，变更档仍标修复中。"
+      },
+      "tasks": [
+        ["join 移出 202 关键路径", "已闭合"],
+        ["root n=21 811.4/976.0", "已闭合"],
+        ["child p95 归因与收尾", "进行中"]
+      ],
+      "detail": "20 passed（test_cancel + test_terminal_route + test_run_revival）；同步回退开关 EUREKA_INTERRUPT_JOIN_SYNC=1。",
+      "links": ["test_reports/r18/R18_FINAL_REPORT.md", ".trae/documents/20261124_模块0_R18停止时延内核join异步化.md"],
+      "marks": []
+    },
+    {
+      "id": "F702-0",
+      "parent": "F701A-CL",
+      "lane": "F702 核潜能释放",
+      "date": "2026-11-19",
+      "status": "已闭合",
+      "label": "F702 立项与四锚",
+      "gist": "36 点 / 6 波次 / 5 面冻结。",
+      "story": {
+        "why": "核潜力审计识别 29 条缺口与人类 4 条轴心验收，停留在路线图。",
+        "what": "立 F702 总工程包：36 点 / 6 波次 / 5 面；人类 V1–V12 裁决折入 v2.2，四锚固定。",
+        "result": "v2.2 gen9 固定（6/6 sha）；执行门 = R15 收口 + F701-a 形式校验；门开前不得改产品。"
+      },
+      "tasks": null,
+      "detail": "定位 = 从现在到人类座签活测 + 装修微调前的总工程包；36 点内核不重定义。",
+      "links": [".eureka/.anchors/specs/F702-kernel-potential-release/spec.md", ".eureka/.anchors/specs/F702-kernel-potential-release/FIXED.json"],
+      "marks": ["V"]
+    },
+    {
+      "id": "F702-A",
+      "parent": "F702-0",
+      "lane": "F702 核潜能释放",
+      "date": "2026-11-26",
+      "status": "已闭合",
+      "label": "面-A 门与预置（program-level）",
+      "gist": "门 11-25 OPEN；面-A 收口。",
+      "story": {
+        "why": "门未过不得动产品，面-A 负责门判据与预置。",
+        "what": "三门判据（R15 收口 / F701-a 17/17 / C4a 门前跑）+ 打包与度量预置。",
+        "result": "2026-11-25 门 OPEN；2026-11-26 面-A 按 program-level 收口，余项（SSE 绿侧 / 签名 / 发行期 / 38 项决策包待裁）挂账。"
+      },
+      "tasks": [
+        ["R15 收口判据", "已闭合"],
+        ["F701-a 17/17 形式校验", "已闭合"],
+        ["C4a 门前跑", "已闭合"],
+        ["FC10/FC12 余项", "进行中"]
+      ],
+      "detail": "收口 = 选项 A（program-level）；不宣称面-A 技术全绿。",
+      "links": ["test_reports/f702/gate/GATE_RECORD.md", "test_reports/f702/gate/FACE_A_CLOSURE_RECORD.md"],
+      "marks": ["V"]
+    },
+    {
+      "id": "F702-B",
+      "parent": "F702-0",
+      "lane": "F702 核潜能释放",
+      "date": "2026-11-26",
+      "status": "进行中",
+      "label": "面-B 核心执行与事件链",
+      "gist": "22 点机制+实测覆盖，待签收。",
+      "story": {
+        "why": "事件与文本链是人类可见的前置：映射缺失、终态错位、去扇出缺失都在这里。",
+        "what": "22 点：契约 E1、投递/终态/映射、无轮次上限与安全阀、lease、工具默认给、会话淘汰、busy/catch_up、入口护栏、去 4096 暗路、热扫/看门狗、canonical 终态。",
+        "result": "22 点机制级 + live/live 等效全覆盖，残差收口完成、三轮 GN-004 CAUTION（HARD 0）；面级仍待人类签收。"
+      },
+      "tasks": [
+        ["E1 公共契约 delta", "已闭合"],
+        ["A1–A6 投递/终态/映射链", "进行中"],
+        ["B1/B3/B8/B9 能力与工具面", "进行中"],
+        ["C1–C5 读面与护栏", "进行中"],
+        ["D1–D5 暗路/热扫/看门狗", "进行中"],
+        ["E2 首可见", "进行中"]
+      ],
+      "detail": "点级三值仍为未闭合；机制与 live 证据已齐，等人类签收。",
+      "links": [
+        ".eureka/specs/F702-kernel-potential-release/zhongda/02-core-delivery/face-tasks.md",
+        ".trae/documents/20261126_模块0_F702_面B残差收尾R2R10R7.md",
+        ".trae/documents/20261126_模块0_F702_D6_canonical终态消费.md"
+      ],
+      "marks": []
+    },
+    {
+      "id": "F702-C",
+      "parent": "F702-0",
+      "lane": "F702 核潜能释放",
+      "date": "2026-11-26",
+      "status": "已闭合",
+      "label": "面-C 能力内建与子代理",
+      "gist": "B2/B4–B7 全栈 live PASS。",
+      "story": {
+        "why": "能力受旧假设压制：工具轮硬上限、子代理孤儿、嵌套深度、默认同步。",
+        "what": "开放 shell、孤儿中断、嵌套深度、默认异步、结构化身份五项内建。",
+        "result": "2026-11-26 人类批准面-C 收口；残差（进程级硬崩溃孤儿 / 异步寿命受父回合约束 / 精确四类 refine 依赖面-B）显式保留。"
+      },
+      "tasks": [
+        ["B2 完整开放 shell + public 保护", "已闭合"],
+        ["B4 孤儿中断", "已闭合"],
+        ["B5 嵌套深度", "已闭合"],
+        ["B6 默认异步", "已闭合"],
+        ["B7 结构化身份", "已闭合"]
+      ],
+      "detail": "全栈 live PASS；收口批准 2026-11-26。",
+      "links": [
+        ".eureka/specs/F702-kernel-potential-release/zhongda/03-capability-strategy/INDEX_f.md",
+        ".trae/documents/20261126_模块0_F702面C能力内建与子代理.md"
+      ],
+      "marks": ["V"]
+    },
+    {
+      "id": "F702-D",
+      "parent": "F702-0",
+      "lane": "F702 核潜能释放",
+      "date": "2026-11-26",
+      "status": "进行中",
+      "label": "面-D 渲染消费",
+      "gist": "D6–D8 证据齐，待终裁。",
+      "story": {
+        "why": "核侧修好后，渲染面要消费 canonical 终态、集群树 BFS 与收敛哨兵。",
+        "what": "D6 canonical 终态消费、D7 集群树 BFS、D8 渲染收敛哨兵。",
+        "result": "三项正式跑均 PASS（D6 GREEN 19/19、RED 4/4 等），面级待独立复核 + 人类终裁。"
+      },
+      "tasks": [
+        ["D6 canonical 终态", "进行中"],
+        ["D7 集群树 BFS", "进行中"],
+        ["D8 收敛哨兵", "进行中"]
+      ],
+      "detail": "证据齐 ≠ 终裁；面级 CP-D-render 未闭合。",
+      "links": [
+        ".eureka/specs/F702-kernel-potential-release/zhongda/04-render-consumption/face-checklist.md",
+        ".trae/documents/20261126_模块0_F702_D6_canonical终态消费.md"
+      ],
+      "marks": []
+    },
+    {
+      "id": "F702-E",
+      "parent": "F702-0",
+      "lane": "F702 核潜能释放",
+      "date": null,
+      "status": "未开始",
+      "label": "面-E 验收与发行",
+      "gist": "BLOCKED(core_dependency)。",
+      "story": {
+        "why": "座签与发行需面-B/C/D 核心跑通。",
+        "what": "F1/F2/F4/F5 测量、残差收口、集成/签名/干净机、人类座签。",
+        "result": "入口 BLOCKED(core_dependency)；全部未开始。"
+      },
+      "tasks": null,
+      "detail": "不得以面-B/C 的局部收口冒充面-E 可启动。",
+      "links": [".eureka/specs/F702-kernel-potential-release/zhongda/05-acceptance-release/INDEX_f.md"],
+      "marks": []
+    },
+    {
+      "id": "F42-P1",
+      "parent": "S5-E",
+      "lane": "f42 TUI 终端表面",
+      "date": "2026-11-26",
+      "status": "进行中",
+      "label": "Phase 1 终端表面执行",
+      "gist": "6/10 点闭合；4 点残余。",
+      "story": {
+        "why": "需要一个全保真终端表面作为桥的又一投影，且不等核潜能释放。",
+        "what": "Rust 单文件 TUI + 后端口 + retarget + 只读树 + 深链/一键拉起；契约 surface_protocol 1.0.0。",
+        "result": "2026-11-26 执行收束：P1.0/P1.5–P1.9 已闭合；P1.1–P1.4 未闭合（思考帧未观测 / 追新未直接观测 / 真机粘贴与 IME / 根裁决无上游生产者）；单元未闭合。"
+      },
+      "tasks": [
+        ["P1.0 骨架与构建", "已闭合"],
+        ["P1.1 BridgeClient / 思考帧", "未闭合"],
+        ["P1.2 渲染核心与追新", "未闭合"],
+        ["P1.3 输入 / 粘贴 / IME", "未闭合"],
+        ["P1.4 裁决起源", "未闭合"],
+        ["P1.5 后端口与契约", "已闭合"],
+        ["P1.6 retarget", "已闭合"],
+        ["P1.7 只读树", "已闭合"],
+        ["P1.8 深链", "已闭合"],
+        ["P1.9 GUI 一键拉起", "已闭合"]
+      ],
+      "detail": "残余 R1–R5 显式保留；BLOCKED/UNDECIDABLE 不写成红/绿。Rust release 单文件 ≈2.1MB，测试 126+。",
+      "links": ["test_reports/f42/phase1/PHASE1_CLOSURE.md", ".eureka/.anchors/specs/f42-tui-surface/spec.md"],
+      "marks": []
+    },
+    {
+      "id": "F42-P2",
+      "parent": "F42-P1",
+      "lane": "f42 TUI 终端表面",
+      "date": null,
+      "status": "未开始",
+      "label": "Phase 2 入口门",
+      "gist": "门 BLOCKED；[V2] 未发生。",
+      "story": {
+        "why": "第二阶段要接线核潜能释放后的能力面，入口未满足。",
+        "what": "T1 工具注册 / T2 launcher / T3 无头 init 三门 + [V2] + C1–C3 记录。",
+        "result": "三门均未满足、[V2] 未发生、C1–C3 未记录 ⇒ BLOCKED(Phase 2 入口门)。"
+      },
+      "tasks": null,
+      "detail": "入口门未过，P2.0–P2.5 全部 gated。",
+      "links": [".eureka/.anchors/specs/f42-tui-surface/spec.md"],
+      "marks": []
+    },
+    {
+      "id": "F41-0",
+      "parent": "F40-CL",
+      "lane": "f41 MDLT 加速套件",
+      "date": "2026-11-19",
+      "status": "已闭合",
+      "label": "规划冻结 v1.0.0",
+      "gist": "四锚冻结；CP0 人类批准。",
+      "story": {
+        "why": "MDLT 执行知识停留描述性手册，读不到 / 不照做 / 不可复用。",
+        "what": "编译为常驻规则 + 路由 skill + 作业卡 + 预制件 + 适配器结构闸门；四锚 v1.0.0。",
+        "result": "2026-11-19 人类 [V] 批准 CP0 冻结；进入 12 工作包执行。"
+      },
+      "tasks": null,
+      "detail": "不新增 MDLT 手法、不重写手册、不新建服务/守护/数据库。",
+      "links": [".trae/specs/f41-mdlt-acceleration/spec.md"],
+      "marks": ["V"]
+    },
+    {
+      "id": "F41-CL",
+      "parent": "F41-0",
+      "lane": "f41 MDLT 加速套件",
+      "date": "2026-11-24",
+      "status": "已闭合",
+      "label": "12 工作包闭合",
+      "gist": "12/12 闭合；人类签收。",
+      "story": {
+        "why": "需要让不照做的人进不去，而不是再写一本手册。",
+        "what": "12 WP：适配器计量、rc 双列、lib/runbook/skill/rules、manifest 硬闸门、warn→hard、并行非劣、手册索引。",
+        "result": "2026-11-24 人类签收「任务闭合」，12/12 WP 与 FC1–FC12 全闭合；残余（核健康、input_ok 抖动、guardian 抢绑）不属本闭合范围。"
+      },
+      "tasks": [
+        ["WP-0.1/0.2 适配器与口径", "已闭合"],
+        ["WP-1.1–1.4 lib/runbook/skill/rules", "已闭合"],
+        ["WP-2.1–2.5 闸门/编排", "已闭合"],
+        ["WP-3.1 手册索引", "已闭合"]
+      ],
+      "detail": "12/12 工作包；FC1–FC12 全闭合；治理锚 F41-MDLT-STATE-20261123-03。",
+      "links": [".trae/specs/f41-mdlt-acceleration/tasks.md", ".trae/specs/f41-mdlt-acceleration/checklist.md"],
+      "marks": ["V"]
+    },
+    {
+      "id": "F38-UNDO",
+      "parent": "F38",
+      "lane": "f38 崔判官系统",
+      "date": "2026-11-20",
+      "status": "进行中",
+      "label": "撤销回合投影",
+      "gist": "投影与 e2e 已过；收口未做。",
+      "story": {
+        "why": "UI「撤销本回合」拿不到真实 CUI 收据，只有空窗或假成功。",
+        "what": "补 reverse-delta/checkpoint 到 ChangeRecord/TurnRecord 的真实投影，并接 prokaryon 生产端。",
+        "result": "投影实现、独立复验 PASS、UI e2e 与真实 applied seed 已过；收口 G2、生产端接 dev、checkpoint 空窗定性未完成。"
+      },
+      "tasks": null,
+      "detail": "2026-11-18 立项；B8/B9 因 governance_write_denied 阻塞。",
+      "links": [".trae/specs/f38-undo-turn-projection/note.md"],
+      "marks": []
+    },
+    {
+      "id": "F38-RC",
+      "parent": "F38",
+      "lane": "f38 崔判官系统",
+      "date": "2026-11-20",
+      "status": "进行中",
+      "label": "回合轴证据轮",
+      "gist": "任务级交付；人因项未跑。",
+      "story": {
+        "why": "冻结回合口径下缺 C_d 与各臂的可核对证据。",
+        "what": "O 离线 + E 真实 CUI + A 对齐三路证据轮。",
+        "result": "G0/G2 PASS、G1/G3 model-conditional、独立审计 15/15；G5 人因 NOT_RUN，全局未闭合。"
+      },
+      "tasks": null,
+      "detail": "claim 归主线程/人类，不越级闭合。",
+      "links": [".trae/specs/f38-rc-turn-axis/note.md", "test_reports/f38/rc_20261119/RC_REPORT.md"],
+      "marks": []
+    },
+    {
+      "id": "F38-B",
+      "parent": "F38",
+      "lane": "f38 崔判官系统",
+      "date": "2026-11-26",
+      "status": "进行中",
+      "label": "CUI 稀疏策略搜索",
+      "gist": "规划闭合；W39 G3 不可判定。",
+      "story": {
+        "why": "CUI 回滚策略缺数学缩搜与可冻结策略卡。",
+        "what": "七阶段规划 + E1/E2/W1–W39 执行：第一代稀疏投机回滚策略与一致性契约。",
+        "result": "规划 T0–T7 闭合、E2 SHA 冻结；执行到 W39b，G3 UNDECIDABLE（样本/边界与 n_limited），第一稀疏策略未闭合。"
+      },
+      "tasks": null,
+      "detail": "W36 采集 BLOCKED（桥账本）、W37 资源 BLOCKED（avail<6144）。",
+      "links": [".trae/specs/f38-b-cui-strategy-search/spec.md", "test_reports/f38/f38b_w39_g3_20261126T220831Z"],
+      "marks": []
+    },
+    {
+      "id": "F24-GB",
+      "parent": "F24",
+      "lane": "f24 全局双通道测试套装",
+      "date": "2026-11-19",
+      "status": "进行中",
+      "label": "黄金基线 GB1/GB2",
+      "gist": "151 检查全绿；总装未闭合。",
+      "story": {
+        "why": "需要「跑一次即知是否动了 S0–S5 机制基线」的唯一总装。",
+        "what": "GB1 静态 151 检查 + A2 D-T5 对齐 + 时间墙拆片 + G-21 修复。",
+        "result": "GB1/a2/p2/p3/G-21 已过；CP-GB-0/A/B/RT/final 均未闭合、mapping_verified=false，总装未闭合。"
+      },
+      "tasks": null,
+      "detail": "11-06 立项；11-18 起 GB2 Wave2/Wave3 推进。",
+      "links": [".trae/specs/f24-golden-baseline/spec.md", "test_reports/f24gb/gb1_static_20261116/static_verify.py"],
+      "marks": []
+    },
+    {
+      "id": "F37-AD",
+      "parent": "F37",
+      "lane": "f37 锚点记账",
+      "date": "2026-11-16",
+      "status": "进行中",
+      "label": "锚点发现落地包",
+      "gist": "带残差 [V] 接受；不宣称全包闭合。",
+      "story": {
+        "why": "锚点发现从方案落到生产接线与打包，需形成可复跑落地包。",
+        "what": "WP-04/06/08/09：当前指纹 PASS、生产接线、P0 20/0/1、pack on。",
+        "result": "2026-11-16 人类 [V] 带残差接受；LAND-GN004 R2 CAUTION-PASS、LAND-G2 done；残余见 spec §13，明示不宣称全包闭合。"
+      },
+      "tasks": null,
+      "detail": "落地包 ≠ 全包闭合；残余逐条在 spec §13 / checklist §11。",
+      "links": [".trae/specs/f37-anchor-discovery/spec.md"],
+      "marks": ["V"]
     }
   ],
   "wave_legend": {
