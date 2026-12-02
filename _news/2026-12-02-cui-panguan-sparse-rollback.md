@@ -36,6 +36,17 @@ Capture records only writes and dirty sets, never scanning the whole tree; stora
 
 **Sparsity.** Under the best policy, about 98% of steps need no checkpoint (checkpoint density about 2%).
 
+<figure class="news-figure">
+  <img src="{{ '/assets/img/news/cui_panguan_sparsity_coverage.png' | relative_url }}" alt="cui-panguan 的检查点密度与覆盖提升">
+  <figcaption>左：实测检查点密度约 2%，约 98% 的步骤无需打点；右：相对均匀打点的覆盖率提升随决策规模增长。</figcaption>
+</figure>
+
+<style>
+.news-figure { margin: 1.8rem auto; text-align: center; }
+.news-figure img { display: block; width: 100%; max-width: 100%; height: auto; margin: 0 auto; }
+.news-figure figcaption { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.5; opacity: 0.72; }
+</style>
+
 **收敛速度。** 冷启动即带稀疏先验，不需要从零学起；对结块型风险，约 10^2–10^3 个决策步即可稳定；对散点型风险不强行学习，直接回退安全策略。
 
 **Convergence.** Cold start carries a sparse prior, so learning does not begin from zero; for clustered risk, the policy stabilizes in roughly 10^2–10^3 decision steps; for scattered risk it does not force learning and falls back to the safe policy.
