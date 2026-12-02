@@ -19,6 +19,7 @@ Only two things remain: finish the cleanup, complete the last repairs, and then 
 <div class="news-cta">
   <a class="news-cta__btn" href="{{ '/news/2026-12-02-prokaryon-new-kernel/' | relative_url }}">Eureka Prokaryon：执行内核完成定形</a>
   <a class="news-cta__btn" href="{{ '/news/2026-12-02-cui-panguan-sparse-rollback/' | relative_url }}">cui-panguan：稀疏投机回滚防灾系统</a>
+  <a class="news-cta__btn" href="{{ '/progress/' | relative_url }}">工程进展：支线与断点全景</a>
 </div>
 
 <style>
