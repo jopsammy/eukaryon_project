@@ -18,6 +18,13 @@ In deep research and practice, we identified five classes of execution-kernel pr
 
 We therefore built our own execution kernel. Its performance is far ahead of the traditional kernel.
 
-![端到端终止性能的 R1–R18 迭代全过程]({{ '/assets/img/news/r18_childstop_r1_r18.png' | relative_url }})
+<figure class="news-figure">
+  <img src="{{ '/assets/img/news/r18_childstop_r1_r18.png' | relative_url }}" alt="端到端终止性能的 R1–R18 迭代全过程">
+  <figcaption>以端到端终止性能为例的迭代全过程：R1–R18 每一轮一个测量点，性能持续优化并最终稳定。</figcaption>
+</figure>
 
-_以端到端终止性能为例的迭代全过程：R1–R18 每一轮一个测量点，性能持续优化并最终稳定。_
+<style>
+.news-figure { margin: 1.8rem auto; text-align: center; }
+.news-figure img { display: block; width: 100%; max-width: 100%; height: auto; margin: 0 auto; }
+.news-figure figcaption { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.5; opacity: 0.72; }
+</style>
