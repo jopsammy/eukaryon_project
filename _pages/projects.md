@@ -125,12 +125,50 @@ nav_order: 2
   border-radius: 4px;
   margin-bottom: 0.6rem;
 }
+.eu-proj__beta {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fff;
+  background: var(--global-theme-color, #b509ac);
+  border-radius: 4px;
+  margin-bottom: 0.6rem;
+}
+.eu-proj__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 0.2rem;
+}
+.eu-proj__dl {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 1.35rem;
+  border-radius: 999px;
+  background: var(--global-theme-color, #b509ac);
+  color: #fff !important;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: transform 0.18s ease;
+}
+.eu-proj__dl:hover {
+  transform: translateY(-1px);
+}
+.eu-proj__note {
+  font-size: 0.74rem;
+  opacity: 0.5;
+  margin-top: 0.5rem;
+}
 </style>
 
 <div class="eu-projects">
 
-  <!-- ===== 00 Eureka Agent · Coming Soon ===== -->
-  <div class="eu-proj eu-proj--coming">
+  <!-- ===== 00 Eureka Agent · 1.0.0-o 内测版 ===== -->
+  <div class="eu-proj">
     <figure class="eu-proj__fig">
       <img src="{{ '/assets/img/figures/fig01-expect-vs-reality-zh.png' | relative_url }}" alt="预期路径 vs 真实长程执行路径" />
       <figcaption class="eu-proj__figcap">
@@ -138,7 +176,7 @@ nav_order: 2
       </figcaption>
     </figure>
     <div class="eu-proj__body">
-      <div class="eu-proj__coming">Coming Soon</div>
+      <div class="eu-proj__beta">内测版 · v1.0.0-o</div>
       <h3 class="eu-proj__t">Eureka Agent</h3>
       <div class="eu-proj__t eu-proj__t--en">An agent kernel born for real long-horizon practice</div>
       <div class="eu-proj__desc">
@@ -147,6 +185,11 @@ nav_order: 2
       <div class="eu-proj__desc eu-proj__desc--en">
         An agent kernel born for real long-horizon practice. Extracts the anchor—contract—review structure and governance infrastructure validated in AC Paradigm V6 on TRAE into a standalone runtime — freeing the Agent from single-platform coupling and sustaining closure across real long-horizon tasks.
       </div>
+      <div class="eu-proj__actions">
+        <a class="eu-proj__dl" href="https://home.eukaryonproject.space/downloads/Eureka-Agent-1.0.0-o-x64-setup.exe" download>点此下载 1.0.0-o 内测版</a>
+        <a class="eu-proj__gh" href="https://github.com/jopsammy/eureka_agent" target="_blank" rel="noopener">开源工程研究仓 GitHub</a>
+      </div>
+      <div class="eu-proj__note" data-eu-dl-stats data-src="https://home.eukaryonproject.space/download-stats.json">下载统计每日更新 · 非实时</div>
     </div>
   </div>
 
@@ -240,3 +283,25 @@ nav_order: 2
   </a>
 
 </div>
+
+<script>
+  (function () {
+    var nodes = document.querySelectorAll("[data-eu-dl-stats]");
+    if (!nodes.length || typeof fetch !== "function") return;
+    var url = nodes[0].getAttribute("data-src");
+    fetch(url, { cache: "no-store" })
+      .then(function (r) {
+        return r.ok ? r.json() : null;
+      })
+      .then(function (d) {
+        if (!d || typeof d.total !== "number") return;
+        var txt =
+          "累计下载 " +
+          d.total +
+          " 次（GitHub Releases + 双站）· 每日更新 · 非实时" +
+          (d.updated_date ? " · 截至 " + d.updated_date : "");
+        for (var i = 0; i < nodes.length; i++) nodes[i].textContent = txt;
+      })
+      .catch(function () {});
+  })();
+</script>

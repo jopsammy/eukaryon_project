@@ -11,7 +11,7 @@ title: Eukaryon Project # the website title (if blank, full name will be used in
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Eukaryon Project——做世界上最好用的 Agent 系统。Building the most usable agent system for real-world long-horizon practice.
 footer_text: >
-  © 2026 Eukaryon Project · <a href="https://github.com/jopsammy/eukaryon_project">GitHub</a> · <a href="https://doi.org/10.5281/zenodo.20470866">Zenodo DOI</a>
+  © 2026 Eukaryon Project · <a href="https://github.com/jopsammy/eukaryon_project">GitHub</a> · <a href="https://github.com/jopsammy/eureka_agent">Eureka Agent 开源仓</a> · <a href="https://doi.org/10.5281/zenodo.20470866">Zenodo DOI</a>
 keywords: eukaryon, agent, long-horizon, AC paradigm, AI # add your own keywords or leave empty
 lang: zh # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: eureka_agent_logo.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)

@@ -86,6 +86,46 @@ latest_posts:
 .eu-path__h { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.35rem; }
 .eu-path__d { font-size: 0.92rem; opacity: 0.7; line-height: 1.55; }
 .eu-join { text-align: center; margin: 2.5rem 0 1rem; font-size: 1.05rem; }
+/* ===== 内测版下载 ===== */
+.eu-dl {
+  margin: 0 auto 2.4rem;
+  max-width: 36em;
+}
+.eu-dl__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 2.1rem;
+  border-radius: 999px;
+  background: var(--global-theme-color, #b509ac);
+  color: #fff !important;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.eu-dl__btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+.eu-dl__ver {
+  font-size: 0.82rem;
+  opacity: 0.62;
+  margin-top: 0.55rem;
+}
+.eu-dl__note {
+  font-size: 0.74rem;
+  opacity: 0.5;
+  margin-top: 0.2rem;
+}
+.eu-dl__repo {
+  font-size: 0.82rem;
+  opacity: 0.7;
+  margin-top: 0.75rem;
+}
+.eu-dl__repo a { color: inherit; }
 </style>
 
 <div class="eu-hero">
@@ -97,8 +137,13 @@ latest_posts:
     让智能真正干预现实、真正把事做成<br>
     我们相信 LLM 的潜力远未释放 —— <b>问题不在基座，在工程</b><br>
     为此，我们在做 <b>Eureka Agent</b><br>一个为真实长程实践而生的 agent 核
-    <br>Coming soon...
   </p>
+  <div class="eu-dl">
+    <a class="eu-dl__btn" href="https://home.eukaryonproject.space/downloads/Eureka-Agent-1.0.0-o-x64-setup.exe" download>点此下载</a>
+    <div class="eu-dl__ver">Eureka Agent 1.0.0-o · 内测版 · Windows x64</div>
+    <div class="eu-dl__note" data-eu-dl-stats data-src="https://home.eukaryonproject.space/download-stats.json">下载统计每日更新 · 非实时</div>
+    <div class="eu-dl__repo">开源工程研究仓 · <a href="https://github.com/jopsammy/eureka_agent" target="_blank" rel="noopener">github.com/jopsammy/eureka_agent</a></div>
+  </div>
   <div class="eu-hero__fig">
     <img src="{{ '/assets/img/figures/fig01-expect-vs-reality-zh.png' | relative_url }}" alt="预期路径 vs 真实长程执行路径" />
     <div class="eu-hero__cap">
@@ -126,3 +171,25 @@ latest_posts:
 <div class="eu-join">
   你也认同？欢迎联系 —— <a href="mailto:jop.sammy@163.com">jop.sammy@163.com</a>
 </div>
+
+<script>
+  (function () {
+    var nodes = document.querySelectorAll("[data-eu-dl-stats]");
+    if (!nodes.length || typeof fetch !== "function") return;
+    var url = nodes[0].getAttribute("data-src");
+    fetch(url, { cache: "no-store" })
+      .then(function (r) {
+        return r.ok ? r.json() : null;
+      })
+      .then(function (d) {
+        if (!d || typeof d.total !== "number") return;
+        var txt =
+          "累计下载 " +
+          d.total +
+          " 次（GitHub Releases + 双站）· 每日更新 · 非实时" +
+          (d.updated_date ? " · 截至 " + d.updated_date : "");
+        for (var i = 0; i < nodes.length; i++) nodes[i].textContent = txt;
+      })
+      .catch(function () {});
+  })();
+</script>

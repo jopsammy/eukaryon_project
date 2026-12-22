@@ -10,8 +10,8 @@ related_publications: true
 ---
 
 > **解决什么**：为长程实践提供独立、可移植的 Agent 运行时核。
-> **当前状态**：阶段一核移植进行中。
-> **入口**：[roadmap / 路线]({{ '/roadmap/' | relative_url }}) · [GitHub](https://github.com/jopsammy/eukaryon_project)
+> **当前状态**：1.0.0-o 内测版已发布（2026-12-23）。
+> **入口**：[下载 1.0.0-o 内测版](https://home.eukaryonproject.space/downloads/Eureka-Agent-1.0.0-o-x64-setup.exe) · [开源工程研究仓](https://github.com/jopsammy/eureka_agent) · [roadmap / 路线]({{ '/roadmap/' | relative_url }}) · [GitHub Release](https://github.com/jopsammy/eureka_agent/releases/tag/v1.0.0-o)
 
 ### Eureka Agent
 
