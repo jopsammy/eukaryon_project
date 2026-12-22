@@ -26,7 +26,7 @@
 .news-figure { margin: 1.8rem auto; text-align: center; }
 .news-figure img { display: block; width: 100%; max-width: 100%; height: auto; margin: 0 auto; }
 .news-figure figcaption { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.5; opacity: 0.72; }
-</style> <p><strong>收敛速度。</strong> 冷启动即带稀疏先验，不需要从零学起；对结块型风险，约 10^2–10^3 个决策步即可稳定；对散点型风险不强行学习，直接回退安全策略。</p> <p><strong>Convergence.</strong> Cold start carries a sparse prior, so learning does not begin from zero; for clustered risk, the policy stabilizes in roughly 10^2–10^3 decision steps; for scattered risk it does not force learning and falls back to the safe policy.</p> <p><strong>性能代价。</strong> 每个核步的决策开销 p50 12.10µs、p99 30.20µs、p999 77.90µs，吞吐 68,493 步/秒；合并后 p99 仅为原生路径的 1.11 倍。39.8 分钟、9 个独立进程块的长稳运行没有泄漏、没有重启、没有孤儿进程。</p> <p><strong>Cost.</strong> Per-kernel-step decision overhead is p50 12.10 µs, p99 30.20 µs, p999 77.90 µs, with 68,493 steps/s throughput; merged p99 is only 1.11× the native path. A 39.8-minute soak across nine independent process blocks showed no leaks, no restarts, and no orphan processes.</p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 . © 2026 Eukaryon Project · <a href="https://github.com/jopsammy/eukaryon_project" rel="external nofollow noopener" target="_blank">GitHub</a> · <a href="https://doi.org/10.5281/zenodo.20470866" rel="external nofollow noopener" target="_blank">Zenodo DOI</a> </div> </footer> <script>
+</style> <p><strong>收敛速度。</strong> 冷启动即带稀疏先验，不需要从零学起；对结块型风险，约 10^2–10^3 个决策步即可稳定；对散点型风险不强行学习，直接回退安全策略。</p> <p><strong>Convergence.</strong> Cold start carries a sparse prior, so learning does not begin from zero; for clustered risk, the policy stabilizes in roughly 10^2–10^3 decision steps; for scattered risk it does not force learning and falls back to the safe policy.</p> <p><strong>性能代价。</strong> 每个核步的决策开销 p50 12.10µs、p99 30.20µs、p999 77.90µs，吞吐 68,493 步/秒；合并后 p99 仅为原生路径的 1.11 倍。39.8 分钟、9 个独立进程块的长稳运行没有泄漏、没有重启、没有孤儿进程。</p> <p><strong>Cost.</strong> Per-kernel-step decision overhead is p50 12.10 µs, p99 30.20 µs, p999 77.90 µs, with 68,493 steps/s throughput; merged p99 is only 1.11× the native path. A 39.8-minute soak across nine independent process blocks showed no leaks, no restarts, and no orphan processes.</p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 . © 2026 Eukaryon Project · <a href="https://github.com/jopsammy/eukaryon_project" rel="external nofollow noopener" target="_blank">GitHub</a> · <a href="https://github.com/jopsammy/eureka_agent" rel="external nofollow noopener" target="_blank">Eureka Agent 开源仓</a> · <a href="https://doi.org/10.5281/zenodo.20470866" rel="external nofollow noopener" target="_blank">Zenodo DOI</a> </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
@@ -144,6 +144,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/eukaryon_project/news/2026-12-19-long-horizon-concept-film/";
+            },},{id: "news-eureka-agent-1-0-0-o-内测版正式启动-eureka-agent-1-0-0-o-internal-beta-launch",
+          title: 'Eureka Agent 1.0.0-o 内测版正式启动 / Eureka Agent 1.0.0-o Internal Beta Launch',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/eukaryon_project/news/2026-12-23-internal-beta-launch/";
             },},{id: "projects-eureka-agent",
           title: 'Eureka Agent',
           description: "从零构建的 Agent 运行时核，专为长程实践设计 / A from-scratch agent runtime kernel designed for long-horizon practice",
