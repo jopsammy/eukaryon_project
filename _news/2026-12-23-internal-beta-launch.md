@@ -10,9 +10,9 @@ Eukaryon Project 完全闭合。首个对外内测版 **Eureka Agent 1.0.0-o** �
 
 Eukaryon Project is fully closed. The first public internal beta, **Eureka Agent 1.0.0-o**, is released and open for testing: a Windows x64 installer of about 806 MB, currently unsigned, 8 GB+ RAM recommended.
 
-这是把 AC 范式 V6 在 TRAE 上验证过的锚点—契约—审查工程能力，移植为独立 Agent 运行时的首个可安装发行版；内核、治理链、TUI、GUI 与本地运行环境全部随包。
+Eureka Agent 是带独立治理层（Eukaryon）的长程实践 Agent 运行时，也是长程实践理论 / AC 范式的工程化实现与实验场：把「跨检查点持续推进、不漂移」的结构下限，落成可安装的运行时——能力层（Prokaryon）、治理层（Eukaryon）与表现层随包交付。
 
-This is the first installable release that ports the anchor—contract—review engineering stack validated in AC Paradigm V6 on TRAE into a standalone agent runtime — shipping the kernel, governance chain, TUI, GUI, and local runtime together.
+Eureka Agent is a long-horizon practice agent runtime with an independent governance layer (Eukaryon) — the engineering realization and experimental ground of long-horizon practice theory and the AC paradigm: the structural lower bound of sustained, drift-free progress across checkpoints, delivered as an installable runtime with three layers — capability (Prokaryon), governance (Eukaryon), and presentation.
 
 ## 下载与源码 / Download & Source
 
